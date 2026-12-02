@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D model · WS Seattle changing station</title>
+<style>
+  :root { --paper:#f4f1ea; --sheet:#fff; --ink:#1d1f22; --soft:#5d6168; --line:#d8d3c7; --amber:#e08a12; --good:#1f7a3a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:15px/1.45 system-ui, sans-serif; }
+  header { padding:12px 16px 6px; max-width:1240px; margin:0 auto; }
+  h1 { margin:0; font-size:20px; } header p { margin:4px 0 0; color:var(--soft); font-size:14px; }
+  main { max-width:1240px; margin:0 auto; padding:6px 16px 24px; display:grid; gap:12px; grid-template-columns:minmax(0, 1fr) 330px; }
+  .stage { position:relative; background:#e9e6de; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  canvas { display:block; width:100%; height:min(72vh, 640px); touch-action:none; }
+  #explode { position:absolute; left:12px; top:12px; font:600 15px system-ui; padding:9px 16px; border-radius:6px;
+             border:1px solid #1d1f22; background:#1d1f22; color:#fff; cursor:pointer; }
+  #explode[aria-pressed="true"] { background:#fff; color:#1d1f22; }
+  .hint { position:absolute; right:12px; bottom:10px; font-size:12px; color:var(--soft); background:rgba(244,241,234,.85); padding:3px 8px; border-radius:4px; }
+  aside { background:var(--sheet); border:1px solid var(--line); border-radius:8px; padding:12px 14px; font-size:14px; align-self:start; }
+  aside h2 { margin:0 0 2px; font-size:22px; } aside h2 span { font:600 13px ui-monospace, Menlo, monospace; color:#fff; background:var(--ink); padding:2px 7px; border-radius:3px; margin-right:8px; vertical-align:3px; }
+  dl { margin:8px 0 0; display:grid; grid-template-columns:auto 1fr; gap:4px 10px; } dt { color:var(--soft); font-size:12.5px; } dd { margin:0; }
+  .flag { margin-top:12px; padding:8px 10px; border-left:4px solid var(--amber); background:#fbf3e6; font-size:13.5px; }
+  .flag b { color:#9a5a00; }
+  .ok { color:var(--good); font-weight:600; }
+  footer { max-width:1240px; margin:0 auto; padding:0 16px 24px; color:var(--soft); font-size:12px; }
+  a { color:#245fa8; }
+  @media (max-width: 860px) { main { grid-template-columns:1fr; } canvas { height:62vh; } }
+
+nav.hub{display:flex;flex-wrap:wrap;gap:0 13px;border-bottom:1px solid var(--line);padding:2px 16px;background:var(--sheet);
+position:sticky;top:0;z-index:5}nav.hub a{color:#245fa8;font-weight:600;font-size:14px;padding:9px 0;text-decoration:none}
+nav.hub a[aria-current]{color:var(--ink);border-bottom:2px solid var(--ink)}
+.hh{max-width:1240px;margin:0 auto;padding:10px 16px 2px}.hh h1{font-size:21px;margin:0}.hh p{margin:3px 0 0;color:var(--soft);font-size:14px}
+.key{max-width:1240px;margin:0 auto;padding:0 16px 8px;font-size:14px}.key ul{padding-left:18px;margin:6px 0}.key li{margin:5px 0}
+.nextp{max-width:1240px;margin:0 auto;padding:0 16px 28px;font-size:15px}
+@media (max-width:860px){canvas{height:52svh}}
+</style>
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/" } }</script>
+</head><body>
+<nav class='hub'><a href='index.html'>Home</a><a href='3d.html' aria-current=page>3D model</a><a href='quote.html'>Quote</a><a href='order.html'>Order list</a><a href='parts.html'>Parts list</a><a href='drawings.html'>Drawings + cut files</a><a href='welds.html'>Weld list</a><a href='install.html'>Install steps</a><a href='open.html'>Still to confirm</a></nav><div class='hh'><h1>3D model</h1><p>One counter. Drag to turn, pinch to zoom, <b>Explode</b> pulls it apart, tap a part for its mark and size. NOT FOR CUTTING: <a href='open.html'>what's still open</a>.</p></div>
+<main>
+  <div class="stage"><canvas id="c"></canvas><button id="explode" aria-pressed="false">Explode</button><span class="hint">tap a part</span></div>
+  <aside id="info"><h2>Tap a part</h2><p style="color:var(--soft);margin:6px 0 0">Each piece shows its mark, size, material and the order line it is cut from.</p>
+    <div class="flag" id="flag"></div></aside>
+</main><div class='key'><h2 style='font-size:17px;margin:4px 0 0'>What the colours mean</h2><ul><li><b>Silver top = A1, the stainless skin</b> wraps over the frame, down the nose and back under; the two front corners are round</li><li><b>Dark grey tubes = the frame</b> C1 across the front, C2 at each end, the small C3 tab under each C2</li><li><b>Light grey bent plates = the brackets D1</b> galvanized, bolted to the tabs, flanges on the wall</li><li><b>Flat sheet on the wall = B1</b> the backing plate; the 16 rods go through it into the block</li><li><b>Round bars = G1 front + G3 ends, on 1/2 posts G2</b> amber = waiting on the GC, not an install question: the posts G2 (our idea; the drawing shows a solid ~1 strip under each bar, RFI 7) and the end bar at the side wall (drawn, but the wall already blocks that end: keep or drop, RFI 3). The front bar and the open-end bar are settled.</li><li><b>Grey blocks = the wall, side wall, curb, floor</b> context, not ours</li></ul></div><p class='nextp'>Next: <a href='quote.html'>Quote</a></p>
+<footer id="foot">Loading the model...</footer>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+const v = '?v=' + Date.now();
+const [data, list] = await Promise.all([fetch('model/mesh.json' + v).then(r => r.json()), fetch('model/rows.json' + v).then(r => r.json())]);
+const toThree = (x, y, z) => new THREE.Vector3(x, z, -y);            // model z-up -> three y-up (CAD-LESSONS 5)
+
+// ---- materials: brushed stainless, galvanized, hardware, translucent block
+function brushedTex() {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 64; const g = c.getContext('2d');
+  g.fillStyle = '#9a9ea3'; g.fillRect(0, 0, 512, 64);
+  for (let i = 0; i < 900; i++) { const y = Math.random() * 64, s = 150 + Math.random() * 80 | 0;
+    g.strokeStyle = `rgba(${s},${s},${s + 4},${0.12 + Math.random() * 0.2})`; g.lineWidth = Math.random() < 0.9 ? 0.6 : 1.2;
+    g.beginPath(); g.moveTo(0, y); g.lineTo(512, y + (Math.random() - 0.5) * 0.6); g.stroke(); }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(0.08, 0.6); return t;
+}
+function spangleTex() {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+  g.fillStyle = '#9aa0a3'; g.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 160; i++) { const s = 120 + Math.random() * 70 | 0; g.fillStyle = `rgba(${s},${s + 3},${s + 5},0.55)`;
+    g.beginPath(); const x = Math.random() * 256, y = Math.random() * 256, r = 6 + Math.random() * 18;
+    for (let k = 0; k < 6; k++) { const a = k / 6 * Math.PI * 2 + Math.random() * 0.5; g.lineTo(x + r * Math.cos(a), y + r * Math.sin(a)); }
+    g.fill(); }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(0.15, 0.15); return t;
+}
+const brushed = brushedTex(), spangle = spangleTex();
+const MAT = {
+  ss:    () => new THREE.MeshPhysicalMaterial({ color: 0xd6d9dd, metalness: 0.55, roughness: 0.35, roughnessMap: brushed, map: brushed, clearcoat: 0.15 }),
+  bar:   () => new THREE.MeshPhysicalMaterial({ color: 0xdfe2e6, metalness: 0.6, roughness: 0.25, roughnessMap: brushed }),
+  galv:  () => new THREE.MeshStandardMaterial({ color: 0xb4babd, metalness: 0.45, roughness: 0.55, map: spangle }),
+  frame: () => new THREE.MeshStandardMaterial({ color: 0x5c6266, metalness: 0.45, roughness: 0.6 }),   // shop-primed (ASSUMED), not galvanized
+  hw:    () => new THREE.MeshStandardMaterial({ color: 0x8b9095, metalness: 0.5, roughness: 0.45 }),
+  cmu:   () => new THREE.MeshStandardMaterial({ color: 0xbdb6a8, roughness: 1, transparent: true, opacity: 0.22, depthWrite: false }),
+  ctx:   () => new THREE.MeshStandardMaterial({ color: 0xa9a59c, roughness: 1, transparent: true, opacity: 0.35, depthWrite: false }),   // curb, base, floor: context
+};
+const CONTEXT = new Set(['cmu', 'ctx']);
+// planar UVs so the brushed grain runs along the counter (model x)
+function uvs(g) {
+  const p = g.attributes.position, uv = new Float32Array(p.count * 2);
+  g.computeVertexNormals(); const n = g.attributes.normal;
+  for (let i = 0; i < p.count; i++) {
+    const ax = Math.abs(n.getX(i)), ay = Math.abs(n.getY(i));
+    uv[2 * i] = ax > 0.7 ? -p.getZ(i) : p.getX(i);
+    uv[2 * i + 1] = ay > 0.7 ? p.getZ(i) : p.getY(i);
+  }
+  g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+}
+
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5)); renderer.shadowMap.enabled = true;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0xe9e6de);
+const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.add(new THREE.HemisphereLight(0xfffaf0, 0x8a8170, 1.1));
+const sun = new THREE.DirectionalLight(0xffffff, 1.4); sun.position.copy(toThree(40, 70, 90)); sun.castShadow = true;   /* in front of the wall */
+sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -50, right: 50, top: 50, bottom: -50, near: 1, far: 300 });
+scene.add(sun);
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), new THREE.MeshStandardMaterial({ color: 0xd9d3c6, roughness: 0.95 }));
+floor.rotation.x = -Math.PI / 2; floor.position.y = -0.3; floor.receiveShadow = true; scene.add(floor);   /* under the modelled floor finish */
+
+const meshes = [];
+for (const p of data.parts) {
+  const g = new THREE.BufferGeometry(); const a = new Float32Array(p.v.length);
+  for (let i = 0; i < p.v.length; i += 3) { a[i] = p.v[i]; a[i + 1] = p.v[i + 2]; a[i + 2] = -p.v[i + 1]; }
+  g.setAttribute('position', new THREE.BufferAttribute(a, 3)); g.setIndex(p.t); uvs(g);
+  const m = new THREE.Mesh(g, (MAT[p.mat] || MAT.hw)());
+  m.castShadow = !CONTEXT.has(p.mat); m.receiveShadow = true;
+  m.userData = { id: p.id, mark: p.mark, home: new THREE.Vector3(), out: toThree(...p.explode) };
+  if (CONTEXT.has(p.mat)) m.raycast = () => {};                       // taps pass through walls, curb, base, floor
+  scene.add(m); meshes.push(m);
+}
+// amber boxes: where the clash check looked hardest (end leg / return lip beside the bracket)
+const flagMat = new THREE.MeshBasicMaterial({ color: 0xe08a12, transparent: true, opacity: 0.35, depthWrite: false });
+const flagLine = new THREE.LineBasicMaterial({ color: 0xc06a00 });
+const flags = [];
+for (const f of data.flags) {
+  const [x0, x1, y0, y1, z0, z1] = f.box, pad = 0.12;
+  const geo = new THREE.BoxGeometry(x1 - x0 + 2 * pad, z1 - z0 + 2 * pad, y1 - y0 + 2 * pad);
+  const b = new THREE.Mesh(geo, flagMat); b.position.copy(toThree((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2));
+  b.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo), flagLine)); b.raycast = () => {};
+  b.userData = { home: b.position.clone() }; scene.add(b); flags.push(b);
+}
+document.getElementById('flag').innerHTML = data.note || '';
+document.getElementById('foot').innerHTML = `${data.parts.filter(p => !CONTEXT.has(p.mat)).length} solids (plus ${data.parts.filter(p => CONTEXT.has(p.mat)).length} context blocks), every pair clash-checked; numbers in <a href="model/checks.json">model/checks.json</a> (${list.all_pass ? '<span class="ok">all PASS</span>' : 'see FAILs'}). STEP: <a href="model/unit.step">unit.step</a> · GLB: <a href="model/unit.glb">unit.glb</a>.`;
+
+// ---- camera
+const camera = new THREE.PerspectiveCamera(36, 1, 0.5, 2000);
+camera.position.copy(toThree(...data.camera.pos));
+const controls = new OrbitControls(camera, canvas); controls.target.copy(toThree(...data.camera.target));
+controls.enableDamping = true; controls.minDistance = 8; controls.maxDistance = 260; controls.update();
+const fit = () => { const w = canvas.clientWidth, h = canvas.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); };
+new ResizeObserver(fit).observe(canvas); fit();
+
+// ---- one Explode button
+let k = 0, goal = 0;
+const btn = document.getElementById('explode');
+btn.onclick = () => { goal = goal ? 0 : 1; btn.setAttribute('aria-pressed', goal ? 'true' : 'false'); btn.textContent = goal ? 'Put it back' : 'Explode'; };
+
+// ---- tap a part
+const info = document.getElementById('info'), flagBox = document.getElementById('flag');
+const ray = new THREE.Raycaster(), ptr = new THREE.Vector2(); let down = null, picked = null;
+canvas.addEventListener('pointerdown', e => { down = [e.clientX, e.clientY]; });
+canvas.addEventListener('pointerup', e => {
+  if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
+  const r = canvas.getBoundingClientRect();
+  ptr.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1);
+  ray.setFromCamera(ptr, camera);
+  const hit = ray.intersectObjects(meshes, false)[0];
+  if (picked) picked.material.emissive?.setHex(0x000000);
+  if (!hit) { picked = null; return; }
+  picked = hit.object; picked.material.emissive?.setHex(0x2a4a7a);
+  const u = picked.userData, row = list.rows[u.mark] || {};
+  info.innerHTML = `<h2><span>${u.mark}</span>${row.name || ''}</h2><p style="margin:2px 0 0;color:var(--soft)">this piece: ${u.id}</p>
+    <dl><dt>Material</dt><dd>${row.mat || ''}</dd><dt>Size</dt><dd>${row.size || ''}</dd>
+    <dt>Qty</dt><dd>${row.per} per unit, <b>${row.total}</b> total</dd><dt>Cut from</dt><dd><b>${row.order}</b> ${row.order_line || ''}</dd>
+    <dt>Tag</dt><dd>${row.tag || ''}</dd></dl>`;
+  info.appendChild(flagBox);
+});
+
+renderer.setAnimationLoop(() => {
+  k += (goal - k) * 0.12; if (Math.abs(goal - k) < 1e-3) k = goal;
+  const e = k * k * (3 - 2 * k);
+  for (const m of meshes) m.position.copy(m.userData.out).multiplyScalar(e);
+  for (const b of flags) b.visible = k < 0.05;
+  controls.update(); renderer.render(scene, camera);
+});
+</script>
+</body></html>
