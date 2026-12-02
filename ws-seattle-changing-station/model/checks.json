@@ -1,0 +1,1624 @@
+{
+  "pairwise_clash": {
+    "ok": true,
+    "clashes": [],
+    "hairlines_le_0_01": [],
+    "pairs_in_contact": 121,
+    "finding": "no overlap between any two parts. The end leg of A1 (END BENDS) hangs 0.141 below the side tube, but the bracket web sits 1/4 inboard of C2's outside face (D10), so the leg passes OUTSIDE the web, not into it: A1 end leg (left) to D1-L web gap 0.281; A1 end leg (right) to D1-R web gap 0.281; A1 under-return free edge to D1 diagonal (both ends) gap 0.154. With D1's web set 1/4 in from C2's outside face (D6) the end leg clears the web by more than the 1/8 a galvanized sideways fit wants (lesson 39)."
+  },
+  "near_misses": {
+    "ok": true,
+    "failing": [],
+    "accepted": {
+      "A1 + B1": [
+        0.014624999999999999,
+        "the 1/16 caulk joint, tapering to ~1/64 at the end legs' bottom back corners (the legs lean 1.19 deg): ACCEPTED, caulk still fills"
+      ],
+      "A1 + G2": [
+        0.014624999999999999,
+        "the 1/32 ring of each 9/16 post hole (plug-weld fills it)"
+      ]
+    },
+    "rule": "gaps under 1/8 between different marks, hardware and wall left out: FAILS on any gap < 1/8 touching galvanized D1 (lesson 39) or any pair not in the accepted list, or under that pair's floor",
+    "rows": [
+      {
+        "a": "A1",
+        "b": "B1",
+        "gap": 0.0163
+      },
+      {
+        "a": "A1",
+        "b": "G2-1",
+        "gap": 0.0312
+      },
+      {
+        "a": "A1",
+        "b": "G2-2",
+        "gap": 0.0312
+      },
+      {
+        "a": "A1",
+        "b": "G2-3",
+        "gap": 0.0312
+      },
+      {
+        "a": "A1",
+        "b": "G2-4",
+        "gap": 0.0312
+      },
+      {
+        "a": "A1",
+        "b": "G2-5",
+        "gap": 0.0312
+      },
+      {
+        "a": "A1",
+        "b": "G2-6",
+        "gap": 0.0312
+      }
+    ],
+    "e1_leg_and_bracket": [
+      {
+        "a": "A1 end leg (left)",
+        "b": "D1-L web",
+        "gap": 0.2812,
+        "where": "leg inside face vs web outside face (sideways)"
+      },
+      {
+        "a": "A1 end leg (right)",
+        "b": "D1-R web",
+        "gap": 0.2812,
+        "where": "leg inside face vs web outside face (sideways)"
+      },
+      {
+        "a": "A1 under-return free edge",
+        "b": "D1 diagonal (both ends)",
+        "gap": 0.1539,
+        "where": "the lip's back-top edge sits at C1's back face, right where the bracket diagonal starts"
+      }
+    ],
+    "note": "A1-B1 = the 1/16 caulk joint at the deck, closing toward the end legs' bottom back corners (the tilt leans the legs 1.19 deg toward the wall); A1-G2 = the 9/16 post holes; A1-D1 = the return lip beside the bracket diagonal; B1-BASE etc. are context"
+  },
+  "nothing_floating": {
+    "ok": true,
+    "floating": [],
+    "rule": "every part reaches the wall through touching parts"
+  },
+  "centred_and_flush": {
+    "A1_on_x0": true,
+    "B1_on_x0": true,
+    "C1_on_x0": true,
+    "G1_on_x0": true,
+    "C3_mirror": true,
+    "C3_against_D1_web": true,
+    "D1_mirror": true,
+    "C2_mirror": true,
+    "D1_web_inset_quarter": true,
+    "D1_top_edge_clipped_short_of_C1": true,
+    "D1_height_at_wall": true,
+    "B1_size": true,
+    "B1_top_6_over_deck_at_wall": true,
+    "G1_on_C1_centreline": true,
+    "G3_mirror": true,
+    "bar_top_nominal": true,
+    "ok": true,
+    "numbers": {
+      "bar_top": 32.0,
+      "deck_at_wall": 29.5993,
+      "deck_at_front": 29.2273,
+      "D1_depth": 15.7658,
+      "D1_h_wall": 21.625,
+      "D1_h_front": 21.2965,
+      "B1": [
+        36.0,
+        29.6875
+      ]
+    }
+  },
+  "centre_of_area_inside_supports": {
+    "deck_centre": [
+      -0.0,
+      9.061
+    ],
+    "frame_outline_x": [
+      -17.8907,
+      17.8907
+    ],
+    "frame_outline_y": [
+      0.0781,
+      17.8907
+    ],
+    "inside": true,
+    "unit_weight_lb": 94.0,
+    "unit_cg_y": 6.847,
+    "cg_inside_bracket_depth": true,
+    "note": "cantilever off the wall: the wall anchors + bracket bearing are the support; the CG sits inside the bracket depth",
+    "ok": true
+  },
+  "a1_imported_from_job_py": {
+    "depth": 17.8594,
+    "job_deck": 17.8594,
+    "nose": 2.2187,
+    "job_nose": 2.2187,
+    "length": 36.0,
+    "L": 36.0,
+    "plan_depth_after_tilt": 17.9017,
+    "note": "the tilt shortens the skin's plan depth by ~0.004 (sec 1.19 deg): negligible, blank unchanged",
+    "ok": true
+  },
+  "joint_schedule": {
+    "ok": true,
+    "rows": [
+      {
+        "j": "J1",
+        "what": "C1 to C2",
+        "how": "shop weld in a fixture, all around, C2 outside faces 35-25/32 (35.781) +0/-1/32 apart at both ends. Ground flush: the welds on the top face, the outside faces AND the bottom at each C1-C2 joint (the return lip's free edge stops there, PASS-2 #9). Frame C1 + C2 + C3: zinc-rich or epoxy primer (PASS-2 #14; the GC confirms against any 05 50 00 spec section). C1's open ends sealed with sealant (NOTE 25)",
+        "tag": "PROPOSED",
+        "pairs": [
+          "C1 + C2"
+        ],
+        "model": true,
+        "missing": []
+      },
+      {
+        "j": "J2",
+        "what": "C2 to D1 (bolted on the bench)",
+        "how": "(2) 3/8-16 bolts per bracket through D1's web and the tab C3 shop-welded under C2 (PROPOSED), heads out under C2, nylon-insert lock nuts inside. Done ON THE BENCH (install step 2): at the side-wall end the web is only 0.48 off the wall, so a 1.23 bolt can't go in after D1 is anchored. C3 meets D1's web at zero clearance by design, which is fine on a bench and why the field never makes this fit. D1's top edge sits under C2 (A500 corner radius up to 9/16 may hold it ~1/16 off C2's flat: the bolts carry it). Only D1 is galvanized, so nothing is welded to zinc",
+        "tag": "PROPOSED",
+        "pairs": [
+          "C2 + D1",
+          "C2 + C3",
+          "C3 + D1",
+          "D1 + F5",
+          "F5 + F6",
+          "F6 + F7",
+          "C3 + F7"
+        ],
+        "model": true,
+        "missing": []
+      },
+      {
+        "j": "J3",
+        "what": "A1 held to the frame (C1 + C2)",
+        "how": "the skin bears on the C1 + C2 tops over UHMW film tape (PROPOSED). Held by (2) #10-24 x 1/2 stainless pan-head screws up through the under-return into C1's bottom wall, 1-1/2 from each end (match-drill #25 through both with the skin on, open the return to #7, tap C1 through it; the UHMW tape runs on unbroken under C1's bottom at each screw and IS the spacer (PASS-5 #11: the gap there is only 0.0385, so the old 1/16 F9 washer can't go in): snug the screw to the tape, not tight; heads bedded in neutral silicone), plus a neutral-cure structural sealant fillet along the inside of each C2 and the back of C1 to the deck underside, applied from below on the bench. The screws sit outside the 30 in knee width: a head under the middle of the return would hang 0.1 below 27 AFF. Alt: CD-welded studs",
+        "tag": "PROPOSED",
+        "pairs": [
+          "A1 + C1",
+          "A1 + C2",
+          "A1 + F8",
+          "C1 + F8"
+        ],
+        "model": true,
+        "missing": []
+      },
+      {
+        "j": "J4",
+        "what": "D1 flange against B1",
+        "how": "galvanized against stainless: UHMW film tape between (PROPOSED); the anchors clamp it through D1's 9/16 x 11/16 horizontal slots (D13)",
+        "tag": "PROPOSED",
+        "pairs": [
+          "B1 + D1"
+        ],
+        "model": true,
+        "missing": []
+      },
+      {
+        "j": "J5",
+        "what": "G2 posts plug-welded in A1; G1 (front) and G3 (ends) welded on G2",
+        "how": "shop-weld the bars to the skin before the slide-on: each 1/2 post is plug-welded in its 9/16 skin hole (the weld fills the 1/32 ring: not a solid), flush with the skin underside, seal-welded and ground on top; the post foot then rests on C1 / C2 through the tape. Nothing hangs below the deck, so the skin still slides on, and no washdown reaches the carbon frame. The posts are PROPOSED, not drawn: the drawing shows a continuous ~1 hollow support under each bar (RFI 7); with the deck falling only toward the front it would hold water behind it, which escapes only past the bar ends at the gaps between the bars. Push/pull on the bar is a new load path through 14 ga skin: the engineer checks it",
+        "tag": "PROPOSED",
+        "pairs": [
+          "C1 + G2",
+          "C2 + G2",
+          "G1 + G2",
+          "G2 + G3"
+        ],
+        "model": true,
+        "missing": []
+      },
+      {
+        "j": "J6",
+        "what": "F1 anchors: B1 + D1 flanges to the CMU",
+        "how": "(4) 1/2 epoxy anchors per callout (READ), 16 per unit. B1 is a PILOT template only (FIX-3D-6, PASS-5 #5): a 1/4 pilot through its 9/16 holes, B1 off the wall for the full bit + cleaning, back on panel adhesive, then each 6-3/4 rod pushed through B1 into the wet adhesive to its projection mark (SITE 6); the 8 middle rods nutted, the 8 end-column rods take the counter's slotted D1 flanges (step 5). Acorn nuts in the knee space. B1 bedded on panel adhesive (PASS-2 #12); CAULK ALL EDGES AT WALL (READ)",
+        "tag": "READ",
+        "pairs": [
+          "F1 + WALL",
+          "F1 + F3",
+          "F2 + F3",
+          "B1 + F2",
+          "D1 + F2",
+          "B1 + WALL"
+        ],
+        "model": true,
+        "missing": []
+      },
+      {
+        "j": "J7",
+        "what": "C2 ends against B1",
+        "how": "primed carbon tube end against stainless: UHMW film tape between (PROPOSED). Not welded or bolted to B1: C2 is held by J1 + J2; the end only bears on the plate",
+        "tag": "PROPOSED",
+        "pairs": [
+          "B1 + C2"
+        ],
+        "model": true,
+        "missing": []
+      }
+    ],
+    "load_path": "LOAD PATH, in plain words: the deck load goes into the skin A1, which bears on the frame tops over the tape (J3). C1 hands its share to the two side tubes C2 through the C1-C2 welds (J1). Each C2 hands it to its bracket D1 through the tab C3 and the 2 bolts (J2: bolt bearing on 14 ga, for the engineer); D1's top edge also sits under C2 but the tube's corner radius means that bearing is not counted on. D1 carries it down the diagonal to its wall flange, and the flange's anchors (J6) hold it to the CMU: the top anchors pull (tension), the bracket's bottom pushes on the wall. B1 is anchored too but carries no frame load. D1 is the weak link (14 ga triangle, free diagonal edge, depth/t ~ 210: edge buckling): NOT ENGINEERED, a licensed engineer sets the load and checks it before D1 is bought or galvanized (PASS-2 #13).",
+    "rule": "every pair a joint row claims is a real contact in the model (lessons 35, 36)"
+  },
+  "joint_contacts_both_ways": {
+    "ok": true,
+    "contact_mark_pairs": [
+      "A1 + C1",
+      "A1 + C2",
+      "A1 + F8",
+      "B1 + C2",
+      "B1 + D1",
+      "B1 + F2",
+      "B1 + WALL",
+      "C1 + C2",
+      "C1 + F8",
+      "C1 + G2",
+      "C2 + C3",
+      "C2 + D1",
+      "C2 + G2",
+      "C3 + D1",
+      "C3 + F7",
+      "D1 + F2",
+      "D1 + F5",
+      "F1 + F3",
+      "F1 + WALL",
+      "F2 + F3",
+      "F5 + F6",
+      "F6 + F7",
+      "G1 + G2",
+      "G2 + G3"
+    ],
+    "unmapped_contacts": [],
+    "rows_with_missing_contacts": [],
+    "rule": "every contact pair in the model maps to a joint row, and every pair a row claims touches in the model"
+  },
+  "joint_contacts_per_instance": {
+    "checked": 112,
+    "not_touching": [],
+    "ok": true,
+    "rule": "every instance pair each joint needs touches (<= 0.001): per instance, not per mark pair"
+  },
+  "flat_folds_into_3d_skin": {
+    "rev": "I",
+    "rule": "folded flat + corner pieces A2 vs the 3D A1: every difference outside the named zones (weld fill at the R 1/2 corners' top + bottom bends; J3 holes match-drilled) <= 0.01 thick",
+    "extra_on_flat": [],
+    "missing_outside_zones": [],
+    "worst_thickness": 0.0,
+    "weld_fill_in3_both_corners": 0.02703,
+    "a2_overlaps_flat_in3": 0.0,
+    "a2_pieces": 2,
+    "ok": true,
+    "self_test_rev_H_square_notch": {
+      "ok": false,
+      "worst": 0.5,
+      "expected_fail": true
+    }
+  },
+  "skin_fit_with_tape": {
+    "ok": true,
+    "tape": 0.012,
+    "opening": 2.0625,
+    "job_opening": 2.0625,
+    "tube_measured": 2.0,
+    "gaps_model": {
+      "return_under_C1": 0.0625,
+      "nose_to_C1_front": 0.0312,
+      "end_leg_to_C2_outside": 0.0312,
+      "end_leg_to_D1_web": 0.2812,
+      "end_leg_over_bolt_heads": 0.2885,
+      "deck_on_frame_tops": 0.0
+    },
+    "clearance_with_tape": {
+      "vertical_tape_on_tops": 0.0505,
+      "vertical_tape_top_and_bottom": 0.0385,
+      "nose_taped": 0.0192,
+      "end_leg_taped_C2": 0.0192,
+      "end_leg_taped_D1": 0.2692,
+      "bolt_heads_below_leg": 0.3005
+    },
+    "welds": "every frame weld on a face the skin touches is ground flush (PROPOSED): 0 added",
+    "path": "the skin slides toward the wall: the return lip passes under C1, the deck over the C1/C2 tops, the end legs outside C2 + D1 and above the D1 bolt heads; it stops with the return's free edge at C1's back face. UHMW tape (0.012, thick end) is not a solid: subtracted here. The skin and frame fits are measured flat (the tilted group is rigid); the D1 gaps in the tilted model"
+  },
+  "anchor_rows_per_section": {
+    "rows_aff": [
+      26.7721,
+      22.7721,
+      10.7721,
+      6.7721
+    ],
+    "below_C2": 0.75,
+    "spacing": [
+      4.0,
+      12.0,
+      4.0
+    ],
+    "section_scaled_rows_aff": [
+      27.0221,
+      23.0221,
+      11.0221,
+      7.0221
+    ],
+    "top_row_edge_to_flange_top": 0.75,
+    "aisc_j3_4_min": 0.75,
+    "washer_top_below_flange_top": 0.0625,
+    "washer_to_C2": 0.0587,
+    "at_scaled_half": {
+      "edge": 0.5,
+      "washer_rides_above_flange": 0.1875,
+      "verdict": "fails AISC J3.4 (0.5 < 0.75) and the washer rides onto C2's end: so 3/4 (PROPOSED)"
+    },
+    "ok": true
+  },
+  "slope_applied": {
+    "deck_deg": 1.1935,
+    "frame_C1_top_deg": 1.1935,
+    "target": 1.19,
+    "tol": 0.05,
+    "falls_to_front": true,
+    "deck_at_wall": 29.5993,
+    "deck_at_front": 29.2273,
+    "fall": 0.372,
+    "ok": true
+  },
+  "bar_top_le_34_everywhere": {
+    "max_z": {
+      "G1": 32.0,
+      "G2-1": 30.5054,
+      "G2-2": 30.5054,
+      "G3-L": 32.3435,
+      "G2-3": 30.8282,
+      "G2-4": 30.5083,
+      "G3-R": 32.3435,
+      "G2-5": 30.8282,
+      "G2-6": 30.5083
+    },
+    "highest": 32.3435,
+    "limit": 34.0,
+    "front_bar_top": 32.0,
+    "nominal": 32.0,
+    "ok": true
+  },
+  "nothing_past_side_wall_end": {
+    "counter_end_x": -18.0,
+    "side_wall_face_x": -18.125,
+    "past_the_end": [],
+    "closest_to_side_wall": [
+      [
+        0.125,
+        "A1"
+      ],
+      [
+        0.125,
+        "B1"
+      ],
+      [
+        0.2343,
+        "C1"
+      ],
+      [
+        0.2343,
+        "C2-L"
+      ]
+    ],
+    "ok": true
+  },
+  "end_bars_present_on_structure": {
+    "rows": [
+      {
+        "bar": "G3-L",
+        "length": 17.3594,
+        "posts": {
+          "G2-3": [
+            "C2-L"
+          ],
+          "G2-4": [
+            "C1"
+          ]
+        },
+        "ok": true
+      },
+      {
+        "bar": "G3-R",
+        "length": 17.3594,
+        "posts": {
+          "G2-5": [
+            "C2-R"
+          ],
+          "G2-6": [
+            "C1"
+          ]
+        },
+        "ok": true
+      }
+    ],
+    "front": {
+      "posts": {
+        "G2-1": [
+          "C1"
+        ],
+        "G2-2": [
+          "C1"
+        ]
+      }
+    },
+    "ok": true,
+    "rule": "each bar has 2 posts touching it, each post touches C1 or C2"
+  },
+  "d1_b1_clear_the_base": {
+    "base_top": 5.6,
+    "D1_bottom": 5.8971,
+    "B1_bottom": 5.9118,
+    "distance": {
+      "B1": 0.3118,
+      "D1-L": 0.2971,
+      "D1-R": 0.2971
+    },
+    "B1_bottom_above_D1_bottom": 0.0147,
+    "ok": true
+  },
+  "anchors_vs_cmu_coursing": {
+    "bed_joints": [
+      5.6,
+      13.6,
+      21.6,
+      29.6,
+      37.6
+    ],
+    "rows": [
+      {
+        "row": 26.7721,
+        "to_bed_joint": 2.8279
+      },
+      {
+        "row": 22.7721,
+        "to_bed_joint": 1.1721
+      },
+      {
+        "row": 10.7721,
+        "to_bed_joint": 2.8279
+      },
+      {
+        "row": 6.7721,
+        "to_bed_joint": 1.1721
+      }
+    ],
+    "pairs_in_one_block": [
+      true,
+      true
+    ],
+    "rule": "FIELD VERIFY: each anchor >= 1 clear of a bed joint (curb top ~5.6 SCALED, 8 in courses)",
+    "ok": true
+  },
+  "leading_edge_27": {
+    "bottom_front_edge_aff": 27.0091,
+    "A1_lowest_point": 27.0091,
+    "target": 27.0,
+    "tol": 0.05,
+    "rule": "the skin's bottom front edge (nose bottom at the front) 27.0 +- 0.05 AFF: >= 27 for ADA 306.3 knee clearance, and not over 27 + tolerance so ADA 307.2 (protruding objects: a leading edge above 27 projects 4 max; this one projects 18) is met. Field: measure AFF at the front edge (floor falls to drains)",
+    "ok": true
+  },
+  "bar_top_32_front_le_34_everywhere": {
+    "front_bar_top": 31.999999999999996,
+    "target": 32.0,
+    "tol": 0.05,
+    "highest": 32.34351375973705,
+    "margin_to_34": 1.65648624026295,
+    "ok": true
+  },
+  "corner_chamfer_clears_R_half": {
+    "skin_R_out": 0.5,
+    "skin_R_in": 0.4219,
+    "chamfer": 0.4375,
+    "arc_clear_analytic": 0.0781,
+    "arc_clear_solid": 0.0552,
+    "need": 0.0312,
+    "tape": 0.012,
+    "unchamfered_corner_would_be": -0.1306,
+    "flat_faces_clear": 0.0312,
+    "rule": "the frame's plan outline >= 1/32 inside the skin's inner arc (measured on the solids and by hand); the tape is on the tops and bottom, not in the corner",
+    "ok": true
+  },
+  "anchor_slots_present": {
+    "slot": "0.5625 x 0.6875 horizontal",
+    "rows": [
+      {
+        "d1": "L",
+        "z": 26.772,
+        "slot_open": true,
+        "metal_round": true,
+        "ok": true
+      },
+      {
+        "d1": "L",
+        "z": 22.772,
+        "slot_open": true,
+        "metal_round": true,
+        "ok": true
+      },
+      {
+        "d1": "L",
+        "z": 10.772,
+        "slot_open": true,
+        "metal_round": true,
+        "ok": true
+      },
+      {
+        "d1": "L",
+        "z": 6.772,
+        "slot_open": true,
+        "metal_round": true,
+        "ok": true
+      },
+      {
+        "d1": "R",
+        "z": 26.772,
+        "slot_open": true,
+        "metal_round": true,
+        "ok": true
+      },
+      {
+        "d1": "R",
+        "z": 22.772,
+        "slot_open": true,
+        "metal_round": true,
+        "ok": true
+      },
+      {
+        "d1": "R",
+        "z": 10.772,
+        "slot_open": true,
+        "metal_round": true,
+        "ok": true
+      },
+      {
+        "d1": "R",
+        "z": 6.772,
+        "slot_open": true,
+        "metal_round": true,
+        "ok": true
+      }
+    ],
+    "top_edge_dist": 0.75,
+    "free_edge_dist": 1.1093,
+    "free_edge_need": 0.875,
+    "bottom_edge_dist": 0.875,
+    "rule": "each of the 8 D1 flange holes is a 9/16 x 11/16 slot along x (probed on the solid); edge distance 3/4 to the top and bottom edges (parallel), 3/4 + 1/8 to the free edge (AISC J3.5)",
+    "ok": true
+  },
+  "knee_space_clear": {
+    "zone": "|x| <= 15 (30 wide), 8 deep behind the front edge, 9 to 27 AFF",
+    "front_edge_y": 17.9961,
+    "hits": [],
+    "j3_screw_heads": [
+      26.8984,
+      26.8984
+    ],
+    "j3_screw_x": [
+      -16.5,
+      16.5
+    ],
+    "ok": true
+  },
+  "d1_clip_clears_skin": {
+    "A1_to_D1": 0.1539,
+    "need": 0.125,
+    "was": 0.0338,
+    "clip": 0.25,
+    "ok": true
+  },
+  "acorn_clamps": {
+    "rod_len": 6.75,
+    "drill_depth": 6.25,
+    "thread_depth": 0.5,
+    "engage_min": 0.4375,
+    "proj_mark_end": 0.65625,
+    "proj_mark_mid": 0.5625,
+    "mark_tol": "+1/64 / -0",
+    "zinc_in_stack": 0.008,
+    "rows": [
+      {
+        "rod": "F1-01",
+        "end_column": true,
+        "past_washer": 0.4525,
+        "past_at_plus_tol": 0.4682,
+        "embed": 6.0156,
+        "ok": true
+      },
+      {
+        "rod": "F1-05",
+        "end_column": false,
+        "past_washer": 0.4535,
+        "past_at_plus_tol": 0.4691,
+        "embed": 6.1094,
+        "ok": true
+      }
+    ],
+    "rule": "past the washer in [7/16, 1/2 - 1/64] at the mark (-0) and still under the 1/2 thread depth at the mark + its tolerance; embed in [6, 6-1/4 - 1/16] (6 still at + the tolerance); tape + D1 zinc in the end-column stack; every rod, from the solids",
+    "ok": true
+  },
+  "c3_weld_clears_d1": {
+    "weld": "0.1875 fillet, inboard",
+    "rows": [
+      {
+        "side": "L",
+        "weld_to_D1": 0.1875,
+        "weld_to_washer_nut": 0.0625,
+        "ok": true
+      },
+      {
+        "side": "R",
+        "weld_to_D1": 0.1875,
+        "weld_to_washer_nut": 0.0625,
+        "ok": true
+      }
+    ],
+    "rule": "W2 >= 1/16 off D1 and >= 1/32 off the J2 washers/nuts",
+    "ok": true
+  },
+  "cut_lengths_match_solids": {
+    "ok": true,
+    "rows": [
+      {
+        "mark": "C1",
+        "printed": 35.7813,
+        "solid": 35.7813,
+        "ok": true
+      },
+      {
+        "mark": "C2 top",
+        "printed": 15.8109,
+        "solid": 15.8109,
+        "ok": true
+      },
+      {
+        "mark": "C2 bottom",
+        "printed": 15.7693,
+        "solid": 15.7693,
+        "ok": true
+      },
+      {
+        "mark": "C3",
+        "printed": 10.0,
+        "solid": 10.0,
+        "ok": true
+      },
+      {
+        "mark": "G1",
+        "printed": 24.0,
+        "solid": 24.0,
+        "ok": true
+      },
+      {
+        "mark": "G3",
+        "printed": 17.3594,
+        "solid": 17.3594,
+        "ok": true
+      },
+      {
+        "mark": "G2",
+        "printed": 1.3281,
+        "solid": 1.3281,
+        "ok": true
+      },
+      {
+        "mark": "F1 (embed + stack, cut rounds up 1/8)",
+        "printed": 6.75,
+        "solid": 6.75,
+        "ok": true
+      },
+      {
+        "mark": "B1 w",
+        "printed": 36.0,
+        "solid": 36.0,
+        "ok": true
+      },
+      {
+        "mark": "B1 h",
+        "printed": 29.6875,
+        "solid": 29.6875,
+        "ok": true
+      },
+      {
+        "mark": "D1 h at wall",
+        "printed": 21.625,
+        "solid": 21.625,
+        "ok": true
+      },
+      {
+        "mark": "A1 blank length - 2 end allowances",
+        "printed": 36.0,
+        "solid": 36.0,
+        "ok": true
+      },
+      {
+        "mark": "A1 flat width (deck + nose + return - 2 BD)",
+        "printed": 21.9111,
+        "solid": 21.9111,
+        "ok": true
+      }
+    ],
+    "a1_fold_back": true,
+    "rule": "each printed stick length / plate size within 1/64 of its solid (the rod may round up 1/8); A1's flat folds back into the 3D skin (fold3d)"
+  },
+  "install_steps_in_order": {
+    "order": true,
+    "screens_before_b1": true,
+    "sizes_printed": true,
+    "sizes_fit": true,
+    "d1_to_galvanizer_first": true,
+    "no_shim_at_site7": true,
+    "steps": [
+      "SHOP 0",
+      "SHOP 1",
+      "SHOP 2",
+      "SHOP 3",
+      "SHOP 4",
+      "SHOP 5",
+      "SITE 6",
+      "SITE 7",
+      "SITE 8"
+    ],
+    "sizes": "rod 1/2, B1 holes 9/16, pilot 1/4, bit 9/16 grouted / 11/16 with screens, ETS506 screen 19/32 OD",
+    "rule": "SITE 6 steps (a)-(g) in order; the 19/32 screens go in (c2) before B1 is rehung (9/16 holes) and are filled from the bottom through B1 after; rod < B1 hole < screen OD < screen bit; SHOP 0 sends D1 to the galvanizer before SHOP 1; SITE 7 has no shims",
+    "ok": true
+  },
+  "c3_position_on_c2_solid": {
+    "rows": [
+      {
+        "side": "L",
+        "printed": [
+          "2.863",
+          "12.863"
+        ],
+        "solid": [
+          2.863,
+          12.863
+        ],
+        "ok": true
+      },
+      {
+        "side": "R",
+        "printed": [
+          "2.863",
+          "12.863"
+        ],
+        "solid": [
+          2.863,
+          12.863
+        ],
+        "ok": true
+      }
+    ],
+    "rule": "printed C3 start/end = the world solids, C2's bottom face from its wall-end corner",
+    "ok": true
+  },
+  "parts_total_equals_nest_total": {
+    "ok": true,
+    "rows": [
+      {
+        "mark": "A1",
+        "parts_list": 2,
+        "nest": 2,
+        "ok": true
+      },
+      {
+        "mark": "A2",
+        "parts_list": 4,
+        "nest": 4,
+        "ok": true
+      },
+      {
+        "mark": "B1",
+        "parts_list": 2,
+        "nest": 2,
+        "ok": true
+      },
+      {
+        "mark": "C1",
+        "parts_list": 2,
+        "nest": 2,
+        "ok": true
+      },
+      {
+        "mark": "C2",
+        "parts_list": 4,
+        "nest": 4,
+        "ok": true
+      },
+      {
+        "mark": "C3",
+        "parts_list": 4,
+        "nest": 4,
+        "ok": true
+      },
+      {
+        "mark": "D1",
+        "parts_list": 4,
+        "nest": 4,
+        "ok": true
+      },
+      {
+        "mark": "G1",
+        "parts_list": 2,
+        "nest": 2,
+        "ok": true
+      },
+      {
+        "mark": "G3",
+        "parts_list": 4,
+        "nest": 4,
+        "ok": true
+      },
+      {
+        "mark": "G4",
+        "parts_list": 12,
+        "nest": 12,
+        "ok": true
+      },
+      {
+        "mark": "G2",
+        "parts_list": 12,
+        "nest": 12,
+        "ok": true
+      },
+      {
+        "mark": "F1",
+        "parts_list": 32,
+        "nest": 32,
+        "ok": true
+      }
+    ]
+  },
+  "parts_list_matches_model": {
+    "ok": true,
+    "rows": [
+      {
+        "mark": "A1",
+        "parts_list": 1,
+        "model": 1,
+        "ok": true
+      },
+      {
+        "mark": "A2",
+        "parts_list": 2,
+        "model": 2,
+        "ok": true
+      },
+      {
+        "mark": "B1",
+        "parts_list": 1,
+        "model": 1,
+        "ok": true
+      },
+      {
+        "mark": "C1",
+        "parts_list": 1,
+        "model": 1,
+        "ok": true
+      },
+      {
+        "mark": "C2",
+        "parts_list": 2,
+        "model": 2,
+        "ok": true
+      },
+      {
+        "mark": "C3",
+        "parts_list": 2,
+        "model": 2,
+        "ok": true
+      },
+      {
+        "mark": "D1",
+        "parts_list": 2,
+        "model": 2,
+        "ok": true
+      },
+      {
+        "mark": "G1",
+        "parts_list": 1,
+        "model": 1,
+        "ok": true
+      },
+      {
+        "mark": "G3",
+        "parts_list": 2,
+        "model": 2,
+        "ok": true
+      },
+      {
+        "mark": "G4",
+        "parts_list": 6,
+        "model": 6,
+        "ok": true
+      },
+      {
+        "mark": "G2",
+        "parts_list": 6,
+        "model": 6,
+        "ok": true
+      },
+      {
+        "mark": "F1",
+        "parts_list": 16,
+        "model": 16,
+        "ok": true
+      },
+      {
+        "mark": "F2",
+        "parts_list": 16,
+        "model": 16,
+        "ok": true
+      },
+      {
+        "mark": "F3",
+        "parts_list": 16,
+        "model": 16,
+        "ok": true
+      },
+      {
+        "mark": "F5",
+        "parts_list": 4,
+        "model": 4,
+        "ok": true
+      },
+      {
+        "mark": "F6",
+        "parts_list": 4,
+        "model": 4,
+        "ok": true
+      },
+      {
+        "mark": "F7",
+        "parts_list": 4,
+        "model": 4,
+        "ok": true
+      },
+      {
+        "mark": "F8",
+        "parts_list": 2,
+        "model": 2,
+        "ok": true
+      }
+    ],
+    "rule": "per-unit count on the list == solids in the model"
+  },
+  "every_part_traces_to_one_order_line": {
+    "ok": true,
+    "rows": [
+      {
+        "mark": "A1",
+        "order": "O1",
+        "ok": true
+      },
+      {
+        "mark": "A2",
+        "order": "O1",
+        "ok": true
+      },
+      {
+        "mark": "B1",
+        "order": "O1",
+        "ok": true
+      },
+      {
+        "mark": "C1",
+        "order": "O3",
+        "ok": true
+      },
+      {
+        "mark": "C2",
+        "order": "O3",
+        "ok": true
+      },
+      {
+        "mark": "C3",
+        "order": "O13",
+        "ok": true
+      },
+      {
+        "mark": "D1",
+        "order": "O2",
+        "ok": true
+      },
+      {
+        "mark": "G1",
+        "order": "O4",
+        "ok": true
+      },
+      {
+        "mark": "G3",
+        "order": "O4",
+        "ok": true
+      },
+      {
+        "mark": "G4",
+        "order": "O1",
+        "ok": true
+      },
+      {
+        "mark": "G2",
+        "order": "O5",
+        "ok": true
+      },
+      {
+        "mark": "F1",
+        "order": "O6",
+        "ok": true
+      },
+      {
+        "mark": "F2",
+        "order": "O7",
+        "ok": true
+      },
+      {
+        "mark": "F3",
+        "order": "O8",
+        "ok": true
+      },
+      {
+        "mark": "F4",
+        "order": "O9",
+        "ok": true
+      },
+      {
+        "mark": "F5",
+        "order": "O14",
+        "ok": true
+      },
+      {
+        "mark": "F6",
+        "order": "O15",
+        "ok": true
+      },
+      {
+        "mark": "F7",
+        "order": "O16",
+        "ok": true
+      },
+      {
+        "mark": "F8",
+        "order": "O17",
+        "ok": true
+      }
+    ]
+  },
+  "nests_fit_with_spacing": {
+    "ok": true,
+    "sheets": {
+      "ss": {
+        "inside_with_border": true,
+        "min_gap": 0.25,
+        "need_gap": 0.25,
+        "holes": 32,
+        "holes_inside_with_edge_distance": true,
+        "tight_holes": [
+          {
+            "part": "B1-1",
+            "hole": 0.5625,
+            "at": [
+              41.911,
+              1.11
+            ],
+            "edge": 0.8603,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "B1-1",
+            "hole": 0.5625,
+            "at": [
+              57.911,
+              1.11
+            ],
+            "edge": 0.8603,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "B1-1",
+            "hole": 0.5625,
+            "at": [
+              59.411,
+              1.11
+            ],
+            "edge": 0.8603,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "B1-1",
+            "hole": 0.5625,
+            "at": [
+              75.411,
+              1.11
+            ],
+            "edge": 0.8603,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "B1-2",
+            "hole": 0.5625,
+            "at": [
+              78.161,
+              1.11
+            ],
+            "edge": 0.8603,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "B1-2",
+            "hole": 0.5625,
+            "at": [
+              94.161,
+              1.11
+            ],
+            "edge": 0.8603,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "B1-2",
+            "hole": 0.5625,
+            "at": [
+              95.661,
+              1.11
+            ],
+            "edge": 0.8603,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "B1-2",
+            "hole": 0.5625,
+            "at": [
+              111.661,
+              1.11
+            ],
+            "edge": 0.8603,
+            "need": 0.75,
+            "ok": true
+          }
+        ],
+        "used_pct": 68.1,
+        "ok": true
+      },
+      "cs": {
+        "inside_with_border": true,
+        "min_gap": 0.25,
+        "need_gap": 0.25,
+        "holes": 24,
+        "holes_inside_with_edge_distance": true,
+        "tight_holes": [
+          {
+            "part": "D1-1",
+            "hole": 0.5625,
+            "at": [
+              1.359,
+              21.125
+            ],
+            "edge": 0.75,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "D1-1",
+            "hole": 0.5625,
+            "at": [
+              1.359,
+              1.125
+            ],
+            "edge": 0.875,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "D1-1",
+            "hole": 0.4375,
+            "at": [
+              5.964,
+              21.045
+            ],
+            "edge": 0.751,
+            "need": 0.625,
+            "ok": true
+          },
+          {
+            "part": "D1-1",
+            "hole": 0.4375,
+            "at": [
+              13.963,
+              20.878
+            ],
+            "edge": 0.7503,
+            "need": 0.625,
+            "ok": true
+          },
+          {
+            "part": "D1-2",
+            "hole": 0.5625,
+            "at": [
+              20.174,
+              1.0
+            ],
+            "edge": 0.75,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "D1-2",
+            "hole": 0.5625,
+            "at": [
+              20.174,
+              21.0
+            ],
+            "edge": 0.875,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "D1-2",
+            "hole": 0.4375,
+            "at": [
+              15.569,
+              1.08
+            ],
+            "edge": 0.751,
+            "need": 0.625,
+            "ok": true
+          },
+          {
+            "part": "D1-2",
+            "hole": 0.4375,
+            "at": [
+              7.571,
+              1.247
+            ],
+            "edge": 0.7503,
+            "need": 0.625,
+            "ok": true
+          },
+          {
+            "part": "D1-3",
+            "hole": 0.5625,
+            "at": [
+              22.643,
+              21.125
+            ],
+            "edge": 0.75,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "D1-3",
+            "hole": 0.5625,
+            "at": [
+              22.643,
+              1.125
+            ],
+            "edge": 0.875,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "D1-3",
+            "hole": 0.4375,
+            "at": [
+              27.248,
+              21.045
+            ],
+            "edge": 0.751,
+            "need": 0.625,
+            "ok": true
+          },
+          {
+            "part": "D1-3",
+            "hole": 0.4375,
+            "at": [
+              35.246,
+              20.878
+            ],
+            "edge": 0.7503,
+            "need": 0.625,
+            "ok": true
+          },
+          {
+            "part": "D1-4",
+            "hole": 0.5625,
+            "at": [
+              41.458,
+              1.0
+            ],
+            "edge": 0.75,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "D1-4",
+            "hole": 0.5625,
+            "at": [
+              41.458,
+              21.0
+            ],
+            "edge": 0.875,
+            "need": 0.75,
+            "ok": true
+          },
+          {
+            "part": "D1-4",
+            "hole": 0.4375,
+            "at": [
+              36.853,
+              1.08
+            ],
+            "edge": 0.751,
+            "need": 0.625,
+            "ok": true
+          },
+          {
+            "part": "D1-4",
+            "hole": 0.4375,
+            "at": [
+              28.854,
+              1.247
+            ],
+            "edge": 0.7503,
+            "need": 0.625,
+            "ok": true
+          }
+        ],
+        "used_pct": 76.9,
+        "ok": true
+      }
+    },
+    "rule": "parts 0.25 apart (real polygon distance), 0.25 from the sheet edge"
+  },
+  "sticks_fit_with_kerf": {
+    "ok": true,
+    "sticks": {
+      "hss": {
+        "stock": 144.0,
+        "cap": 142.0,
+        "max_used": 135.556,
+        "sticks": 1,
+        "ok": true
+      },
+      "fb": {
+        "stock": 240.0,
+        "cap": 238.0,
+        "max_used": 40.5,
+        "sticks": 1,
+        "ok": true
+      },
+      "bar1": {
+        "stock": 144.0,
+        "cap": 142.0,
+        "max_used": 118.188,
+        "sticks": 1,
+        "ok": true
+      },
+      "bar12": {
+        "stock": 144.0,
+        "cap": 142.0,
+        "max_used": 17.437,
+        "sticks": 1,
+        "ok": true
+      },
+      "rod": {
+        "stock": 72.0,
+        "cap": 70.0,
+        "max_used": 68.75,
+        "sticks": 4,
+        "ok": true
+      }
+    },
+    "rule": "0.125 kerf per cut, each stick holds its length - 2.0 (lesson 21)"
+  },
+  "every_order_line_covers_need": {
+    "ok": true,
+    "rows": [
+      {
+        "line": "O3",
+        "offer": 144.0,
+        "need_with_kerf": 135.556,
+        "margin": 2.0,
+        "sticks": 1,
+        "left_on_worst": 8.444,
+        "ok": true
+      },
+      {
+        "line": "O3",
+        "offer": 288.0,
+        "need_with_kerf": 135.556,
+        "margin": 2.0,
+        "sticks": 1,
+        "left_on_worst": 152.444,
+        "ok": true
+      },
+      {
+        "line": "O13",
+        "offer": 240.0,
+        "need_with_kerf": 40.5,
+        "margin": 2.0,
+        "sticks": 1,
+        "left_on_worst": 199.5,
+        "ok": true
+      },
+      {
+        "line": "O13",
+        "offer": 48.0,
+        "need_with_kerf": 40.5,
+        "margin": 2.0,
+        "sticks": 1,
+        "left_on_worst": 7.5,
+        "ok": true
+      },
+      {
+        "line": "O4",
+        "offer": 144.0,
+        "need_with_kerf": 118.188,
+        "margin": 2.0,
+        "sticks": 1,
+        "left_on_worst": 25.812,
+        "ok": true
+      },
+      {
+        "line": "O5",
+        "offer": 144.0,
+        "need_with_kerf": 17.437,
+        "margin": 2.0,
+        "sticks": 1,
+        "left_on_worst": 126.563,
+        "ok": true
+      },
+      {
+        "line": "O5",
+        "offer": 24.0,
+        "need_with_kerf": 17.437,
+        "margin": 2.0,
+        "sticks": 1,
+        "left_on_worst": 6.563,
+        "ok": true
+      },
+      {
+        "line": "O6",
+        "offer": 72.0,
+        "need_with_kerf": 220.0,
+        "margin": 2.0,
+        "sticks": 4,
+        "left_on_worst": 3.25,
+        "ok": true
+      },
+      {
+        "line": "O7",
+        "buys": 50,
+        "need": 32,
+        "ok": true
+      },
+      {
+        "line": "O8",
+        "buys": 50,
+        "need": 32,
+        "ok": true
+      },
+      {
+        "line": "O9",
+        "buys": 100,
+        "need": 32,
+        "ok": true
+      },
+      {
+        "line": "O14",
+        "buys": 8,
+        "need": 8,
+        "ok": true
+      },
+      {
+        "line": "O15",
+        "buys": 8,
+        "need": 8,
+        "ok": true
+      },
+      {
+        "line": "O16",
+        "buys": 8,
+        "need": 8,
+        "ok": true
+      },
+      {
+        "line": "O17",
+        "buys": 10,
+        "need": 4,
+        "ok": true
+      },
+      {
+        "line": "O10-S",
+        "branch": "screens",
+        "hole_in3": 1.412,
+        "cart_in3": 39.7,
+        "holes_a_cart": 27,
+        "need_with_plus_1": 3,
+        "buys": 3,
+        "ok": true
+      },
+      {
+        "line": "O10-G",
+        "branch": "grouted",
+        "hole_in3": 0.453,
+        "cart_in3": 15.34,
+        "holes_a_cart": 31,
+        "need_with_plus_1": 3,
+        "buys": 3,
+        "ok": true
+      },
+      {
+        "line": "O1",
+        "sheet": [
+          120.0,
+          48.0
+        ],
+        "ok": true
+      },
+      {
+        "line": "O2",
+        "sheet": [
+          48.0,
+          24.0
+        ],
+        "ok": true
+      }
+    ],
+    "rule": "sticks: every offered length holds the pieces + kerf + 2 in (an alternate cut in one piece); counted items: buys >= need; sheets: the nest fits"
+  },
+  "d1_flange_edge_distance": {
+    "hole_from_free_edge": 1.1093,
+    "min_aisc_j3_4": 0.75,
+    "washer_inside_free_edge": 0.4218,
+    "margin": 0.3593,
+    "washer_on_flange": 0.1285,
+    "top_row_to_flange_top": 0.75,
+    "bottom_row_to_flange_bottom": 0.875,
+    "washer_below_flange_top": 0.0625,
+    "web_bolts_to_web_top": 0.7509,
+    "web_bolt_min": 0.625,
+    "ok": true,
+    "rule": "1/2 bolt min edge 3/4 (AISC J3.4) to the free edge AND the top edge; the washer lies on the flange: inside its free edge, below its top edge, clear of the web inside face (lesson 39); the 3/8 web bolts 5/8 (ASSUMED) from the web top"
+  },
+  "all_pass": true,
+  "fit_dims_print_model": {
+    "rows": [
+      {
+        "what": "frame width (J1 + SHOP 1)",
+        "printed": "35-25/32",
+        "model": 35.7813,
+        "ok": true
+      },
+      {
+        "what": "frame width (J1 + SHOP 1)",
+        "printed": "35-25/32",
+        "model": 35.7813,
+        "ok": true
+      },
+      {
+        "what": "B1 top AFF (SITE 6)",
+        "printed": "35-19/32",
+        "model": 35.5993,
+        "ok": true
+      }
+    ],
+    "frame_strings": 2,
+    "b1_strings": 1,
+    "stale_35_13_16": false,
+    "ok": true,
+    "rule": "every printed fit dimension within 1/64 of the model (1/32 half up, one string); the 1/16-rounded 35-13/16 never appears"
+  }
+}

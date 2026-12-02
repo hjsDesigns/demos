@@ -1,0 +1,216 @@
+{
+ "rows": {
+  "A1": {
+   "name": "Top skin, formed (deck + nose + under-return + 2 end legs) [corners: RFI 2]",
+   "mat": "14 ga 304 #4 stainless",
+   "size": "36.000 L x 17.859 deep (18 wall to nose) x 2.219 nose; flat blank 21.911 x 40.161 (rev I: corner notch 2.581 x 4.552, deck corner R 0.344); 2 front plan corners R 1/2 = corner piece A2 TIG'd in; 6 post holes 9/16 cut in the flat; 2 holes #7 in the under-return (J3, match-drilled)",
+   "per": 1,
+   "total": 2,
+   "order": "O1",
+   "tag": "L READ, blank rev E, R 1/2 SCALED (D14)",
+   "order_line": "14 ga 304/304L #4 stainless sheet, PVC film one side (LASER-grade film if a fiber laser cuts it), mill test report (MTR) requested. Ships 0.075 (OnlineMetals 719) to 0.078: mic it and re-run the flat (SHOP 3), 48 x 120 in = a 4 x 10 ft sheet (alt 60 x 120 in = 5 x 10 ft)"
+  },
+  "A2": {
+   "name": "Skin corner piece (one per front corner of A1), formed R 1/2, TIG'd in, ground, #4 [RFI 2: R 1/2 as drawn vs R 1/8]",
+   "mat": "14 ga 304 #4 stainless (from the O1 drop)",
+   "size": "developed 0.714 wide x 2.063 tall, formed to R 1/2 outside (0.422 inside) over a 3/4-13/16 round (304 springs back open), checked with an R 1/2 radius gauge; weld fill at the top bend + the return end",
+   "per": 2,
+   "total": 4,
+   "order": "O1",
+   "tag": "PROPOSED (D14 corner method); size DERIVED (rev I fold-back)",
+   "order_line": "14 ga 304/304L #4 stainless sheet, PVC film one side (LASER-grade film if a fiber laser cuts it), mill test report (MTR) requested. Ships 0.075 (OnlineMetals 719) to 0.078: mic it and re-run the flat (SHOP 3), 48 x 120 in = a 4 x 10 ft sheet (alt 60 x 120 in = 5 x 10 ft)"
+  },
+  "B1": {
+   "name": "Backing plate, 16 holes 9/16 (a PILOT template only: 1/4 pilot through it, never the full bit)",
+   "mat": "14 ga 304 #4 stainless",
+   "size": "36 wide x 29-11/16 tall (29.6875); Hayden's guess 36 x 36",
+   "per": 1,
+   "total": 2,
+   "order": "O1",
+   "tag": "36 READ x 29-11/16 DERIVED (D12)",
+   "order_line": "14 ga 304/304L #4 stainless sheet, PVC film one side (LASER-grade film if a fiber laser cuts it), mill test report (MTR) requested. Ships 0.075 (OnlineMetals 719) to 0.078: mic it and re-run the flat (SHOP 3), 48 x 120 in = a 4 x 10 ft sheet (alt 60 x 120 in = 5 x 10 ft)"
+  },
+  "C1": {
+   "name": "Front tube, 2 holes tapped 10-24 in the bottom wall (J3)",
+   "mat": "HSS 2x2x3/16 A500, zinc-rich or epoxy primer (PROPOSED)",
+   "size": "35.781 long, square cut, front-end corners chamfered 7/16 x 45 deg (D14); taps 16.5 each side of centre",
+   "per": 1,
+   "total": 2,
+   "order": "O3",
+   "tag": "tube READ (small stacked fraction, 3/16 best read); length DERIVED, chamfer PROPOSED",
+   "order_line": "HSS 2x2x3/16 A500 tube, 12 ft stick (stock 2, 4, 6, 8, 12 or 24 ft, +-1/4; alt 24 ft)"
+  },
+  "C2": {
+   "name": "Side tube",
+   "mat": "HSS 2x2x3/16 A500, zinc-rich or epoxy primer (PROPOSED)",
+   "size": "15.811 long point (top), wall end cut 1.19 deg off square so it stands plumb on the slope (15.769 at the bottom)",
+   "per": 2,
+   "total": 4,
+   "order": "O3",
+   "tag": "length DERIVED",
+   "order_line": "HSS 2x2x3/16 A500 tube, 12 ft stick (stock 2, 4, 6, 8, 12 or 24 ft, +-1/4; alt 24 ft)"
+  },
+  "C3": {
+   "name": "Bolt tab, welded under C2, 2 holes 7/16 [PROPOSED, not drawn (Q5)]",
+   "mat": "flat bar 3/16 x 1-1/2 A36, primed with the frame",
+   "size": "10 long x 1-1/2 x 3/16; 2.863 to 12.863 from C2's wall end along C2's BOTTOM face (the short point of the plumb cut; 2.905 from the top long point, squared down), outer face 0.325 in from C2's outside face (D1's web bears on it): set it off the actual galvanized D1, not off the number; W2 weld",
+   "per": 2,
+   "total": 4,
+   "order": "O13",
+   "tag": "PROPOSED",
+   "order_line": "Flat bar 3/16 x 1-1/2 A36, 20 ft (or a 4 ft cut / shop drop)"
+  },
+  "D1": {
+   "name": "End bracket, 1 bend (flange in), 4 anchor slots 9/16 x 11/16 (horizontal) + 2 bolt holes 7/16, top-front corner clipped 1/4 x 1/4; 1 LH + 1 RH [HOLD: engineer's load first]",
+   "mat": "14 ga HR carbon (A1011 CS), hot-dip galvanized ASTM A123 (D1 only), straightened + holes reamed after the dip",
+   "size": "web 15.766 deep x 21-5/8 tall at the wall (21.297 at the front: the top edge follows the 1.19 deg slope), flange 2.000 (ASSUMED); flat 17.634 top / 2.868 bottom at ri = t, K 0.42 (ASSUMED). Hayden's guess 18 x 28",
+   "per": 2,
+   "total": 4,
+   "order": "O2",
+   "tag": "21-5/8 DERIVED (D12); slots (D13); flange 2, ri, K ASSUMED; 7/8 below the bottom row PROPOSED (drawn ~1-7/16, on the base top)",
+   "order_line": "14 ga (0.075) hot-rolled sheet, ASTM A1011 CS (P&O not needed: the galvanizer pickles). HOLD: buy after the engineer's load (a diagonal return flange would change D1's blank), 24 x 48 in = a 2 x 4 ft cut (Metals Depot stock)"
+  },
+  "G1": {
+   "name": "Barrier bar, front (ends capped)",
+   "mat": "1-1/2 OD x 0.065 304 welded tube, ASTM A554, 180-grit polished OD (PROPOSED)",
+   "size": "24.000 long",
+   "per": 1,
+   "total": 2,
+   "order": "O4",
+   "tag": "1-1/2 SCALED, 24 SCALED, tube PROPOSED",
+   "order_line": "1-1/2 OD x 0.065 (16 ga) 304 welded tube, ASTM A554, 180-grit polished OD (matches #4) (end caps G4 are cut from the O1 drop), 12 ft cut (or 20 ft)"
+  },
+  "G3": {
+   "name": "Barrier bar, end (ends capped) [open end: as drawn, settled; side-wall end: RFI 3, GC keep or drop]",
+   "mat": "1-1/2 OD x 0.065 304 welded tube, ASTM A554, 180-grit polished OD (PROPOSED)",
+   "size": "17.359 long",
+   "per": 2,
+   "total": 4,
+   "order": "O4",
+   "tag": "plan end bands SCALED (D5)",
+   "order_line": "1-1/2 OD x 0.065 (16 ga) 304 welded tube, ASTM A554, 180-grit polished OD (matches #4) (end caps G4 are cut from the O1 drop), 12 ft cut (or 20 ft)"
+  },
+  "G4": {
+   "name": "Bar end cap (both ends of G1 and each G3), TIG'd on, ground [PROPOSED, not drawn]",
+   "mat": "14 ga 304 #4 stainless (from the O1 drop)",
+   "size": "disc 1-1/2 dia",
+   "per": 6,
+   "total": 12,
+   "order": "O1",
+   "tag": "PROPOSED (one source: the O1 drop)",
+   "order_line": "14 ga 304/304L #4 stainless sheet, PVC film one side (LASER-grade film if a fiber laser cuts it), mill test report (MTR) requested. Ships 0.075 (OnlineMetals 719) to 0.078: mic it and re-run the flat (SHOP 3), 48 x 120 in = a 4 x 10 ft sheet (alt 60 x 120 in = 5 x 10 ft)"
+  },
+  "G2": {
+   "name": "Bar post (2 per bar), stands SQUARE TO THE DECK (1.19 deg off plumb), not plumb [PROPOSED, not drawn: RFI 7]",
+   "mat": "1/2 dia 304 cold-finished round bar (PROPOSED)",
+   "size": "1.328 long",
+   "per": 6,
+   "total": 12,
+   "order": "O5",
+   "tag": "PROPOSED, not drawn: the drawing shows a continuous ~1 support under each bar (RFI 7); length DERIVED; dia PROPOSED; plug-welded in the skin (J5 PROPOSED)",
+   "order_line": "1/2 dia 304 cold-finished round bar for the posts G2: PROPOSED, not drawn (RFI 7). If the GC wants the drawn continuous support, buy ~9.8 ft of 1 x 1-1/2 x 16 ga 304 rect tube instead, 2 ft cut (or 12 ft)"
+  },
+  "F1": {
+   "name": "Anchor rod 1/2-13, set to a projection mark",
+   "mat": "18-8 / 304 all-thread, ASTM F593 (PROPOSED)",
+   "size": "6-3/4 long; push each rod in to its mark (+1/64 / -0): 21/32 past B1's face at the 2 end columns, 9/16 at the 2 middle columns (leaves 0.45 / 0.45 past the washer: full 7/16 engagement, 1/64+ short of the acorn's 1/2 thread depth); embed 6.02 / 6.11 in a 6-1/4 deep hole",
+   "per": 16,
+   "total": 32,
+   "order": "O6",
+   "tag": "16 READ (4 callouts x 4); 6-3/4 + mark PROPOSED (PASS-5 #4)",
+   "order_line": "1/2-13 all-thread rod, 18-8 / 304 stainless, ASTM F593 (stock: Mutual Screw, Tanner, BBI). SET-3G's F593 304/316 listing is its CONCRETE ESR (ESR-4057); its masonry ESR is 'pending' (Simpson C-A-2023), so the engineer accepts it in grouted CMU or names a masonry-listed adhesive (OPEN 1), 6 ft (10 rods of 6-3/4 a stick)"
+  },
+  "F2": {
+   "name": "Flat washer 1/2 USS",
+   "mat": "18-8 stainless (PROPOSED)",
+   "size": "1-3/8 OD",
+   "per": 16,
+   "total": 32,
+   "order": "O7",
+   "tag": "ASSUMED",
+   "order_line": "1/2 USS flat washers, 18-8 stainless, box of 50"
+  },
+  "F3": {
+   "name": "Acorn (cap) nut 1/2-13: covers the rod ends in the knee space",
+   "mat": "18-8 stainless (PROPOSED)",
+   "size": "3/4 AF, 13/16 tall, thread depth 1/2 (spin one on before setting rods)",
+   "per": 16,
+   "total": 32,
+   "order": "O8",
+   "tag": "ASSUMED",
+   "order_line": "1/2-13 acorn (cap) nuts, 18-8 stainless, 13/16 tall, THREAD DEPTH >= 1/2 (McMaster / Lawson standard), box of 50"
+  },
+  "F4": {
+   "name": "Screen tube 1/2 (not modelled: inside the wall) [OPEN: may drop if the cells are grouted]",
+   "mat": "Simpson ETS506 (only with ET-HP; only if the cells are hollow)",
+   "size": "6.000 long",
+   "per": 16,
+   "total": 32,
+   "order": "O9",
+   "tag": "screen tubes READ; 6 long = the ASSUMED embed",
+   "order_line": "Simpson ETS506 screen tubes (1/2 rod, 6 long, 19/32 OD, 11/16 hole): bought WITH O10-S only (the drawn screens); they work ONLY with Simpson ET-HP, never with SET-3G (Simpson C-A-2021 p.73). O10-G (grouted, no screens) = 0, carton of 100"
+  },
+  "F5": {
+   "name": "Hex bolt 3/8-16 x 1, D1 web to C3 tab [PROPOSED, not drawn (Q5)]",
+   "mat": "hot-dip galvanized A307 (PROPOSED)",
+   "size": "1 long",
+   "per": 4,
+   "total": 8,
+   "order": "O14",
+   "tag": "PROPOSED",
+   "order_line": "3/8-16 x 1 hex bolts, hot-dip galvanized A307, box of 100 (or 8 loose)"
+  },
+  "F6": {
+   "name": "Lock nut 3/8-16, nylon insert",
+   "mat": "hot-dip galvanized, tapped oversize for HDG bolts",
+   "size": "9/16 AF",
+   "per": 4,
+   "total": 8,
+   "order": "O15",
+   "tag": "PROPOSED",
+   "order_line": "3/8-16 nylon-insert lock nuts, HOT-DIP GALVANIZED, tapped oversize for HDG bolts (a zinc-plated nut binds on an HDG bolt), box of 25 (or 8 loose)"
+  },
+  "F7": {
+   "name": "Flat washer 3/8 USS (under the nut)",
+   "mat": "hot-dip galvanized",
+   "size": "1 OD",
+   "per": 4,
+   "total": 8,
+   "order": "O16",
+   "tag": "PROPOSED",
+   "order_line": "3/8 USS flat washers, hot-dip galvanized, box of 25 (or 8 loose)"
+  },
+  "F8": {
+   "name": "Pan-head screw #10-24 x 1/2, J3 (skin to C1) [PROPOSED, not drawn]",
+   "mat": "18-8 stainless",
+   "size": "1/2 long",
+   "per": 2,
+   "total": 4,
+   "order": "O17",
+   "tag": "PROPOSED",
+   "order_line": "#10-24 x 1/2 pan-head machine screws, 18-8 stainless, pack of 10"
+  },
+  "WALL": {
+   "name": "8 in CMU wall (context only)",
+   "mat": "CMU, cells grouted at anchors (READ)",
+   "size": "-",
+   "per": 0,
+   "total": 0,
+   "order": "-",
+   "tag": "READ",
+   "order_line": "not ours"
+  },
+  "-": {
+   "name": "8 in CMU wall (context only)",
+   "mat": "CMU, cells grouted at anchors (READ)",
+   "size": "-",
+   "per": 0,
+   "total": 0,
+   "order": "-",
+   "tag": "READ",
+   "order_line": "not ours"
+  }
+ },
+ "clash": "no overlap between any two parts. The end leg of A1 (END BENDS) hangs 0.141 below the side tube, but the bracket web sits 1/4 inboard of C2's outside face (D10), so the leg passes OUTSIDE the web, not into it: A1 end leg (left) to D1-L web gap 0.281; A1 end leg (right) to D1-R web gap 0.281; A1 under-return free edge to D1 diagonal (both ends) gap 0.154. With D1's web set 1/4 in from C2's outside face (D6) the end leg clears the web by more than the 1/8 a galvanized sideways fit wants (lesson 39).",
+ "all_pass": true
+}
